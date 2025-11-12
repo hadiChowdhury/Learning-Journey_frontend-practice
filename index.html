@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="images/www.png" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Login Page Design</title>
+  </head>
+  <body>
+    <div class="login-container">
+      <form id="login-form">
+        <h2>Welcome Back</h2>
+        <p>Welcome back @Shihab! Please enter your details</p>
+        <div class="input-group">
+          <label for="email">Email<span class="required">*</span></label>
+          <input
+            type="email"
+            id="email"
+            placeholder="Enter your valid email"
+            required
+          />
+        </div>
+        <div class="input-group">
+          <div class="password-header">
+            <label for="password"
+              >Password<span class="required">*</span></label
+            >
+            <a href="" class="forgot-password">Forget password</a>
+          </div>
+          <input
+            type="password"
+            id="password"
+            placeholder="Enter your valid password"
+            required
+          />
+        </div>
+        <button type="submit" class="btn btn-primary">Login</button>
+        <button type="submit" class="btn btn-secondary">
+          Sign in with Google
+        </button>
+        <p class="signup">
+          Don't have an account? <a href="">Sign up for free</a>
+        </p>
+      </form>
+    </div>
+  </body>
+</html>
