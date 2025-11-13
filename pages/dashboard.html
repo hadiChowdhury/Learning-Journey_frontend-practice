@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../assets/dashboard.css" />
+    <title>CashCanvas</title>
+  </head>
+  <body>
+    <div class="app-shell">
+      <nav>
+        <div class="logo-header">
+          <img src="../images/www.png" alt="CashCanvas Logo" class="logo-img" />
+          <h2>CashCanvas</h2>
+        </div>
+
+        <div class="user-profile">
+          <span>Hi! Shihab</span>
+        </div>
+
+        <ul class="nav-list">
+          <li>
+            <a href="#" class="active">
+              <img src="../images/www.png" alt="" class="nav-icon" />
+              <span>Dashboard</span>
+            </a>
+          </li>
+        </ul>
+
+        <a href="../pages/index.html" class="logout-button">
+          <span>Logout</span>
+        </a>
+      </nav>
+      <main>
+        <div class="main-header">
+        <h1>Dashboard</h1>
+        
+        <div class="header-actions">
+            <button id="show-income-modal" class="btn btn-primary">+ Add Income</button>
+            <button id="show-expense-modal" class="btn btn-secondary">+ Add Expense</button>
+        </div>
+    </div>
+
+    <div class="summary-grid">
+        <div class="summary-card">
+            <h2>Total Income</h2>
+            <span id="total-income" class="amount income">$0.00</span>
+        </div>
+
+        <div class="summary-card">
+            <h2>Total Expense</h2>
+            <span id="total-expense" class="amount expense">$0.00</span>
+        </div>
+    </div>
+      </main>
+    </div>
+  </body>
+</html>
