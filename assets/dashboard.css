@@ -1,0 +1,187 @@
+body {
+    background-color: rgb(241, 241, 241);
+    margin: 0;
+}
+.app-shell {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    min-height: 100vh;
+}
+nav {
+    display: flex;
+    flex-direction: column; /* Stacks everything vertically */
+    height: 100vh;           /* Makes the nav full-height */
+    padding: 24px;
+    box-sizing: border-box;
+    background-color: #1A202C; /* Your dark color */
+    color: white;
+}
+.nav-list {
+    list-style: none; /* Removes the bullets */
+    padding: 0;
+    margin: 0;
+}
+.nav-list a {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 8px; /* Space between links */
+
+    color: #EEE; /* Light text color */
+    text-decoration: none;
+    transition: background-color 0.2s ease; /* Smooth hover */
+}
+.nav-list a.active {
+    background-color: #FFFFFF; /* White background */
+    color: #1A202C; /* Dark text */
+    font-weight: 600;
+}
+.nav-list a:not(.active):hover {
+    background-color: #333; /* A slightly lighter dark color */
+}
+.profile-info {
+    color: #FFF; /* Makes "Hi! Shihab" white */
+}
+
+.logout-button {
+    color: #888; /* A subtle gray for a secondary link */
+    font-size: 14px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.logout-button:hover {
+    color: #FFF; /* Brightens on hover */
+}
+/* Make the icon a good size */
+.nav-icon {
+    width: 20px;
+    height: 20px;
+}
+.logo-header{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 24px;
+}
+.logo-img{
+    width: 32px;
+    height: 32px;
+    border-radius: 4px;
+}
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px; /* Give it some nice padding */
+    color: #FFFFFF;
+    font-weight: 500;
+    /* Add a line below it to separate it from the nav */
+    border-bottom: 1px solid #333;
+    margin-bottom: 24px; /* Space before the nav links */
+}
+
+.profile-img {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%; /* Make the avatar a circle */
+}
+.logout-button {
+    /* --- THIS IS THE MAGIC --- */
+    margin-top: auto; 
+
+    /* These styles make it look like your other nav links */
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px 16px;
+    border-radius: 8px;
+
+    color: #EEE;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.logout-button:hover {
+    background-color: #333;
+}
+
+
+main {
+    padding: 32px;
+    /* The body is already this color, but this ensures it's correct */
+    background-color: rgb(241, 241, 241);
+}
+.main-header {
+    display: flex;
+    justify-content: space-between; /* This is the magic! */
+    align-items: center;
+    margin-bottom: 32px; /* Space before the cards */
+}
+
+.main-header h1 {
+    margin: 0; /* Remove default margin */
+    font-size: 28px;
+    color: #1A202C;
+}
+
+.header-actions {
+    display: flex;
+    gap: 16px; /* Space between the buttons */
+}
+.btn {
+    padding: 10px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+.btn:hover {
+    transform: translateY(-2px); /* Lifts the button a bit */
+}
+.btn-primary {
+    background-color: #007BFF; /* A nice primary blue */
+    color: white;
+}
+.btn-secondary {
+    background-color: #1A202C; /* Your dark sidebar color */
+    color: white;
+}
+.summary-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Two equal columns */
+    gap: 24px; /* Space between the cards */
+}
+
+.summary-card {
+    background-color: #FFFFFF; /* Pure white */
+    padding: 24px;
+    border-radius: 16px; /* Soft rounded corners */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* Subtle shadow */
+}
+
+.summary-card h2 {
+    margin: 0 0 8px 0; /* Space between title and amount */
+    font-size: 16px;
+    color: #888; /* A secondary gray color */
+    font-weight: 500;
+}
+
+.summary-card .amount {
+    display: block; /* Makes it take its own line */
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.summary-card .income {
+    color: #2ECC71; /* A nice green */
+}
+
+.summary-card .expense {
+    color: #E74C3C; /* A nice red */
+}

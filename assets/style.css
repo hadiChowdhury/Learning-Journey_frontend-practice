@@ -7,7 +7,7 @@ body {
   min-height: 100vh;
 }
 
-.login-container {
+.form-container {
   background-color: #ffffff;
   padding: 2rem;
   border-radius: 20px;
@@ -88,4 +88,14 @@ label {
 }
 .signup a {
   color: blue;
+}
+
+/* Sign Up Page */
+
+.name-row{
+  display: flex;
+  gap: 1rem;
+}
+.name-row .input-group{
+  flex: 1;
 }
