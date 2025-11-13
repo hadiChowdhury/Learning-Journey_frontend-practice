@@ -27,7 +27,7 @@ label {
 .input-group {
   margin-bottom: 1rem;
 }
-.input-group label {
+.input-group > label {
   display: block;
   margin-bottom: 0.5rem;
   font-weight: bold;
@@ -68,6 +68,16 @@ label {
 .btn-secondary {
   background-color: white;
   color: black;
+}
+.btn-google{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.btn-google img {
+    width: 20px;
+    height: 20px;
+    margin-right: 10px;
 }
 .required {
   color: red;
